@@ -2,8 +2,8 @@
 
 > **Come compilare questo template:** inserisci solo `{{DA COMPILARE: Nome e Cognome}}` e `{{DA COMPILARE: Classe}}`. Il resto del documento è già impostato come base per le prossime esercitazioni.
 
-**Autore:** `{{DA COMPILARE: Nome e Cognome}}`
-**Classe:** `{{DA COMPILARE: Classe}}`
+**Autore:** Samuele Valagussa
+**Classe:** 4^F
 **Stato avanzamento:** Lezione 1 — Analisi iniziale
 
 ---
